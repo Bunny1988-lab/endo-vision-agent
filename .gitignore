@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Frontend
+apps/dashboard/node_modules/
+apps/dashboard/dist/
+
+# Data, Models & Tracking
+data/raw/
+data/processed/
+models/checkpoints/
+mlruns/
+*.onnx
+*.engine
+*.pt
+*.pth
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

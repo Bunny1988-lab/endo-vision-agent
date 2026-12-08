@@ -1,0 +1,15 @@
+[project]
+name = "endovision-ai"
+version = "0.1.0"
+description = "Semi-autonomous agentic Computer Vision Engineering platform for spatiotemporal endoscopic lesion detection and segmentation."
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "unit: fast isolated unit tests",
+    "integration: API and orchestrator integration tests",
+    "hardware: tests requiring CUDA GPU hardware",
+]
